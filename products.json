@@ -288,20 +288,7 @@
   "science_qr": [],
   "qr_tips": {},
   "contact": null,
-  "specs": [
-   [
-    "1瓶",
-    "90"
-   ],
-   [
-    "3瓶",
-    "240"
-   ],
-   [
-    "5瓶",
-    "380"
-   ]
-  ],
+  "specs": [],
   "soldout": false,
   "presale": null,
   "hidden": false
