@@ -1611,11 +1611,13 @@
   "id": 44,
   "name": "MCT油（纯C8型·中链甘油三酯）",
   "price": "90",
-  "ratio": 0.9481,
-  "main": "1/images/44_MCT油 (C8C10油)/主图.png",
+  "ratio": 0.4792,
+  "main": "1/images/44_MCT油 (C8C10油)/01_主图.png",
   "main_thumb": "1/images/44_MCT油 (C8C10油)/主图_thumb.jpg",
   "images": [
-   "1/images/44_MCT油 (C8C10油)/主图.png"
+   "1/images/44_MCT油 (C8C10油)/01_主图.png",
+   "1/images/44_MCT油 (C8C10油)/02.jpg",
+   "1/images/44_MCT油 (C8C10油)/03.jpg"
   ],
   "use": [
    {
