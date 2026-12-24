@@ -126,6 +126,67 @@
   "hidden": false
  },
  {
+  "id": 107,
+  "name": "三板斧.六件套",
+  "price": "173-776",
+  "ratio": 0.9481,
+  "main": "2/images/05_基础全营养素定制粉/主图.png",
+  "main_thumb": "2/images/05_基础全营养素定制粉/主图_thumb.jpg",
+  "images": [
+   "2/images/05_基础全营养素定制粉/06.jpg",
+   "2/images/05_基础全营养素定制粉/07.jpg",
+   "2/images/05_基础全营养素定制粉/08.jpg",
+   "2/images/05_基础全营养素定制粉/09.jpg",
+   "2/images/05_基础全营养素定制粉/10.jpg",
+   "2/images/05_基础全营养素定制粉/11.jpg",
+   "2/images/05_基础全营养素定制粉/12.jpg",
+   "2/images/05_基础全营养素定制粉/13.jpg",
+   "2/images/05_基础全营养素定制粉/14.jpeg",
+   "2/images/05_基础全营养素定制粉/15.jpeg",
+   "2/images/05_基础全营养素定制粉/16.jpeg",
+   "2/images/05_基础全营养素定制粉/17.jpeg",
+   "2/images/05_基础全营养素定制粉/18.jpeg",
+   "2/images/05_基础全营养素定制粉/19.jpeg",
+   "2/images/05_基础全营养素定制粉/20.jpeg",
+   "2/images/05_基础全营养素定制粉/21.jpeg",
+   "2/images/05_基础全营养素定制粉/22.jpg",
+   "2/images/05_基础全营养素定制粉/23.png",
+   "2/images/05_基础全营养素定制粉/24.png",
+   "2/images/05_基础全营养素定制粉/25.jpg",
+   "2/images/05_基础全营养素定制粉/26.jpg",
+   "2/images/05_基础全营养素定制粉/27.jpg",
+   "2/images/05_基础全营养素定制粉/28.jpg"
+  ],
+  "use": [
+   {
+    "text": "保健六件套（胶原蛋白肽 散装 + VC泡腾粉 代糖甜味）.使用说明.Ai功用科普.成分表等",
+    "url": "https://sps.yy-gp.com/hoj/i.html#s=P111:15,P129:2,P101:1,P117:15,P009:10,P044:8"
+   },
+   {
+    "text": "保健六件套（胶原蛋白肽 独立条装 + VC泡腾粉 代糖甜味）.使用说明.Ai功用科普.成分表等",
+    "url": "https://sps.yy-gp.com/hoj/i.html#s=P111:15,P129:2,P101:1,P117:15,P009:10,P044:8"
+   },
+   {
+    "text": "B版基础全营养素定制粉（202607版·去B族）.使用说明.Ai功用科普.成分表等",
+    "url": "https://sps.yy-gp.com/hoj/i.html#s=P111:15"
+   },
+   {
+    "text": "A版基础全营养素定制粉（202604版·条装）.使用说明.Ai功用科普.成分表等",
+    "url": "https://sps.yy-gp.com/hoj/i.html#s=P109:15"
+   }
+  ],
+  "articles": [],
+  "buy": [],
+  "direct": null,
+  "science_qr": [],
+  "qr_tips": {},
+  "contact": null,
+  "specs": [],
+  "soldout": false,
+  "presale": null,
+  "hidden": false
+ },
+ {
   "id": 5,
   "name": "基础全营养素定制粉",
   "price": "99-190",
