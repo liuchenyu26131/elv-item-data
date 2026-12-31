@@ -355,6 +355,44 @@
   "hidden": false
  },
  {
+  "id": 108,
+  "name": "三丁酸甘油酯代灌胶囊",
+  "price": "90-380",
+  "ratio": 1.0,
+  "main": "3/images/08_2三丁酸甘油酯代灌胶囊/主图.jpg",
+  "main_thumb": "3/images/08_2三丁酸甘油酯代灌胶囊/主图_thumb.jpg",
+  "images": [
+   "3/images/08_2三丁酸甘油酯代灌胶囊/主图.jpg",
+   "3/images/08_2三丁酸甘油酯代灌胶囊/02.jpg",
+   "3/images/08_2三丁酸甘油酯代灌胶囊/03.jpg",
+   "3/images/08_2三丁酸甘油酯代灌胶囊/04.jpg",
+   "3/images/08_2三丁酸甘油酯代灌胶囊/05.jpg",
+   "3/images/08_2三丁酸甘油酯代灌胶囊/06.jpg"
+  ],
+  "use": [
+   {
+    "text": "三丁酸甘油酯代灌胶囊.使用说明.Ai功用科普.成分表等",
+    "url": "https://sps.yy-gp.com/hoj/i.html#s=P102:2"
+   }
+  ],
+  "articles": [],
+  "buy": [
+   {
+    "label": "购买链接",
+    "applink": "#小程序://EternallawVita正分子营养店/0KBSBJwDpeMyiob",
+    "nickname": "EternallawVita正分子营养店"
+   }
+  ],
+  "direct": "https://elv.wang/pages/product/detail?id=88&shopid=35IZ",
+  "science_qr": [],
+  "qr_tips": {},
+  "contact": null,
+  "specs": [],
+  "soldout": false,
+  "presale": null,
+  "hidden": false
+ },
+ {
   "id": 9,
   "name": "纯肌肽锌 · 复合肌肽锌 · 吡啶甲酸锌",
   "price": "50-70",
